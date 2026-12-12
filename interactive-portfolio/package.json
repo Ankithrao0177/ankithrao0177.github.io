@@ -1,0 +1,25 @@
+{
+  "name": "interactive-portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "terser": "^5.28.1"
+  },
+  "compilerOptions": {
+    "types": ["./node_modules/kaplay/dist/declaration/global.d.ts"]
+  },
+  "dependencies": {
+    "kaplay": "3001.0.19"
+  }
+}
